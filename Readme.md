@@ -104,18 +104,18 @@ Happy exploring! 🎯
 | 2 | Airbnb Open Data | This dataset describes the listing activity of homestays in New York City | [Link](https://www.kaggle.com/datasets/arianazmoudeh/airbnbopendata) |
 
 ## Information Technology and Tech Datasets
+
 | # | Dataset | Description | Link |
 |---|---|---|---|
-
 | 1 | Phishing Websites 🧑‍💻 | This dataset collected mainly from: PhishTank archive, MillerSmiles archive, Googleâ€™s searching operators. | [Link](https://archive.ics.uci.edu/dataset/327/phishing+websites) |
 | 2 | PC4 Software defect prediction | One of the NASA Metrics Data Program defect data sets. Data from flight software for earth orbiting satellite.  | [Link](https://www.openml.org/search?type=data&sort=runs&status=active&id=1049) |
 | 3 | RT-IoT2022 🖥️ | The RT-IoT2022, a proprietary dataset derived from a real-time IoT infrastructure, is introduced as a comprehensive resource integrating a diverse range of IoT devices and sophisticated network attack methodologies. | [Link](https://archive.ics.uci.edu/dataset/942/rt-iot2022) |
 
 
 ## Miscellaneous Datasets
+
 | # | Dataset | Description | Link |
 |---|---|---|---|
-
 | 1 | Combined Cycle Power Plant 🏭 | The dataset contains 9568 data points collected from a Combined Cycle Power Plant over 6 years (2006-2011), when the plant was set to work with full load. | [Link](https://archive.ics.uci.edu/dataset/294/combined+cycle+power+plant) |
 | 2 | Trending Youtube Video Statistics (113 Countries) | Top 50 latest trending videos on YouTube across 113 countries with daily updates. | [Link](https://www.kaggle.com/datasets/asaniczka/trending-youtube-videos-113-countries) |
 | 3 | Electricity - ELEC2 | This data was collected from the Australian New South Wales Electricity Market. | [Link](https://www.openml.org/search?type=data&sort=runs&status=active&id=151) |
